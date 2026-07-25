@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ellacloudai.controller",
+      "sha256_cert_fingerprints": [
+        "B4:2A:BA:C7:CE:EC:38:C0:E9:B0:26:CC:A1:6B:5C:1D:74:78:83:32:C1:92:15:48:08:2A:28:44:30:78:AF:D5"
+      ]
+    }
+  }
+]

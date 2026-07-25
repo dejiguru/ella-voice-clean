@@ -1,0 +1,1059 @@
+{
+  "testDate": "2026-06-06T01:05:50.171Z",
+  "totalArtists": 30,
+  "availableCount": 30,
+  "unavailableCount": 0,
+  "errorCount": 0,
+  "artists": [
+    {
+      "artist": "Davido",
+      "tracks": [
+        {
+          "title": "Davido-One-Thing",
+          "artist": "JVO Records",
+          "duration": "3:19",
+          "id": "VEPBK6y"
+        },
+        {
+          "title": "Adekunle-Gold-High-ft-Davido-(JustNaija.com)",
+          "artist": "TrillerAlice",
+          "duration": "3:14",
+          "id": "jlbJ1"
+        },
+        {
+          "title": "Davido - 2020 Letter To You",
+          "artist": "Portal JB Musik",
+          "duration": "1:55",
+          "id": "LjXwG"
+        },
+        {
+          "title": "Waiting (with Lettie)",
+          "artist": "David Baron",
+          "duration": "3:15",
+          "id": "plJdM"
+        },
+        {
+          "title": "Free-Afrobeats-Davido-x-Mayorkun-x-Adekunle-Gold-Type-Beat-via-instrumentals.com_.ng_",
+          "artist": "Tomisin Adebola",
+          "duration": "3:16",
+          "id": "oaYP7"
+        }
+      ]
+    },
+    {
+      "artist": "Wizkid",
+      "tracks": [
+        {
+          "title": "Island Stream | Tory Lanez x Wizkid Type Beat",
+          "artist": "T.Sty1ez",
+          "duration": "2:35",
+          "id": "Zlpyl46"
+        },
+        {
+          "title": "Intro - Wizkid ",
+          "artist": "Latel Lulu",
+          "duration": "0:22",
+          "id": "OjdXJ4"
+        },
+        {
+          "title": "Asa-IDG-ft-WizKid-(JustNaija.com)",
+          "artist": "Adedamz1",
+          "duration": "3:08",
+          "id": "vgwwm"
+        },
+        {
+          "title": "Wine To The Top (ft Wizkid)",
+          "artist": "Vybz Kartel",
+          "duration": "3:46",
+          "id": "92gmr8a"
+        },
+        {
+          "title": "Olamide x Wizkid type beat  Afrobeat Instrumental Morning",
+          "artist": "DziBeatz",
+          "duration": "3:32",
+          "id": "AMdNv"
+        }
+      ]
+    },
+    {
+      "artist": "Burna Boy",
+      "tracks": [
+        {
+          "title": "Burna boy Cover ",
+          "artist": "Latel Lulu",
+          "duration": "0:17",
+          "id": "9b5OvK0"
+        },
+        {
+          "title": "Afro Type Beat x Burna Boy Type Beat - ''WHY NOT''",
+          "artist": "STARK MADE THIS ",
+          "duration": "2:24",
+          "id": "7YJOVPy"
+        },
+        {
+          "title": "TitoM, Yuppe and Burna Boy - Tshwala Bam Remix [Ft. S.N.E] (Official Video) [Hg3aMnVU1xU]",
+          "artist": "@davidjonnes099",
+          "duration": "3:40",
+          "id": "aAg3rYa"
+        },
+        {
+          "title": "[SOLD] Kcee x Burna Boy Type Beat 2022 - ''ON''",
+          "artist": "STARK MADE THIS ",
+          "duration": "3:15",
+          "id": "qG0bY"
+        },
+        {
+          "title": "Jorja Smith feat. Burna Boy - Be Honest OFNS Remix",
+          "artist": "OFNS",
+          "duration": "3:42",
+          "id": "zEdm7"
+        }
+      ]
+    },
+    {
+      "artist": "Asake",
+      "tracks": [
+        {
+          "title": "Best Of Asake Mix",
+          "artist": "DJ DONMIX",
+          "duration": "106:57",
+          "id": "rzNJdxZ"
+        },
+        {
+          "title": "Asake-Ft-Olamide-Omo-Ope-(TrendyBeatz.com)",
+          "artist": "Ebodele Ayokunle",
+          "duration": "2:47",
+          "id": "0RKM2"
+        },
+        {
+          "title": "Asake-Omo-Ope-ft.-Olamide",
+          "artist": "Joshua",
+          "duration": "2:46",
+          "id": "N6P7p"
+        },
+        {
+          "title": "Asake-Sungba",
+          "artist": "Adedamz1",
+          "duration": "3:11",
+          "id": "V6dd9"
+        },
+        {
+          "title": "Asake-Trabaye-Official-Lyric-Video-veKu9fWWeJ0_5",
+          "artist": "Quddus",
+          "duration": "2:53",
+          "id": "lJPEG"
+        }
+      ]
+    },
+    {
+      "artist": "Tiwa Savage",
+      "tracks": [
+        {
+          "title": "Tiwa_savage-Standing_ovation_",
+          "artist": "Amakajudith",
+          "duration": "3:12",
+          "id": "O6GP4"
+        },
+        {
+          "title": "Zinoleesky-feat.Tiwa-Savage-Jaiye-Foreign",
+          "artist": "brodajumjum",
+          "duration": "3:10",
+          "id": "P6ZoR"
+        },
+        {
+          "title": "Zinoleesky-feat.Tiwa-Savage-Jaiye-Foreign--[TrendyBeatz.com]",
+          "artist": "Miss matey",
+          "duration": "3:10",
+          "id": "mQqNj"
+        },
+        {
+          "title": "1da Banton - No Wahala (Remix) [feat. Kizz Daniel & Tiwa Savage] (NetNaija.com)",
+          "artist": "Yhubee",
+          "duration": "2:58",
+          "id": "K9vKr"
+        },
+        {
+          "title": "Davido_ft_Tiwa_Savage_-_Tanana",
+          "artist": "JVO Records",
+          "duration": "3:40",
+          "id": "4J5Pj9"
+        }
+      ]
+    },
+    {
+      "artist": "Yemi Alade",
+      "tracks": [
+        {
+          "title": "Academic Degenerate ",
+          "artist": "Scan-N-Kutt",
+          "duration": "3:21",
+          "id": "kJ301"
+        },
+        {
+          "title": "Alan_Walker_-_Faded_(West_Side_987_Reggae_Remix)(0)[1]",
+          "artist": "Danilo Verdesia",
+          "duration": "3:43",
+          "id": "o4jMoPd"
+        },
+        {
+          "title": "aristocat queen[remix up beat]by groove academy",
+          "artist": "Sunset Voices",
+          "duration": "3:08",
+          "id": "m75lRpy"
+        },
+        {
+          "title": "our sorrow[remix by groove academy]",
+          "artist": "Sunset Voices",
+          "duration": "3:12",
+          "id": "WgWNy8K"
+        },
+        {
+          "title": "La impostora - (Marka Registrada) Produced By La Akademia Musical",
+          "artist": "IsaacProducciones.",
+          "duration": "4:25",
+          "id": "GVJaMNj"
+        }
+      ]
+    },
+    {
+      "artist": "Tekno",
+      "tracks": [
+        {
+          "title": "Miny - Hard Tekno [IHC-001]",
+          "artist": "Miny",
+          "duration": "3:50",
+          "id": "nl2jK"
+        },
+        {
+          "title": "Miny - Tekno Break",
+          "artist": "Miny",
+          "duration": "4:10",
+          "id": "LKP7r"
+        },
+        {
+          "title": "Miny - Tekno Party",
+          "artist": "Miny",
+          "duration": "4:18",
+          "id": "LWpYj"
+        },
+        {
+          "title": "Triberie V1 mix ( Tribe / Tekno )",
+          "artist": "ZEELER",
+          "duration": "75:14",
+          "id": "VR7Wb"
+        },
+        {
+          "title": "Spookybro & Komplichated - Tekno Bassheadz [emengy]",
+          "artist": "Spookybro",
+          "duration": "3:24",
+          "id": "K9o6PxO"
+        }
+      ]
+    },
+    {
+      "artist": "Flavour",
+      "tracks": [
+        {
+          "title": "Add A Little Flavour",
+          "artist": "Stewart X",
+          "duration": "4:02",
+          "id": "V05z009"
+        },
+        {
+          "title": "sSlowly - Flavour ",
+          "artist": "Future Vibes",
+          "duration": "2:18",
+          "id": "b4aZP"
+        },
+        {
+          "title": "King Peanuts - Deep flavour",
+          "artist": "King Peanuts",
+          "duration": "3:39",
+          "id": "kvm0V"
+        },
+        {
+          "title": "MAXIMUM FLAVOUR",
+          "artist": "Smash Records Ent",
+          "duration": "3:52",
+          "id": "jYwG1"
+        },
+        {
+          "title": "Taska Black - Comedown (High Flavour Remix)",
+          "artist": "High Flavour",
+          "duration": "3:39",
+          "id": "w78p1"
+        }
+      ]
+    },
+    {
+      "artist": "Phyno",
+      "tracks": [
+        {
+          "title": "Phyno-Bia",
+          "artist": "Reignmore",
+          "duration": "3:39",
+          "id": "mQ6PA"
+        },
+        {
+          "title": "dhyno, Stereomania & Kristoffer Eikrem - Soft Turn",
+          "artist": "Radio Juicy",
+          "duration": "2:13",
+          "id": "KvXO4w"
+        },
+        {
+          "title": "TEMPLE VIBEZ",
+          "artist": "VOYAGE CLASSIC",
+          "duration": "0:15",
+          "id": "G0paygw"
+        },
+        {
+          "title": "Trap crunch snipet",
+          "artist": "VOYAGE CLASSIC",
+          "duration": "0:20",
+          "id": "QRx454v"
+        },
+        {
+          "title": "Timaya-Telli-Person-Feat.-Phyno-Olamide",
+          "artist": "Victoria Nwose",
+          "duration": "3:50",
+          "id": "AkMom"
+        }
+      ]
+    },
+    {
+      "artist": "Olamide",
+      "tracks": [
+        {
+          "title": "Olamide - Celebrate ",
+          "artist": "OLAMIDE BADDOO",
+          "duration": "2:56",
+          "id": "50vjMxV"
+        },
+        {
+          "title": "Asake-Ft-Olamide-Omo-Ope-(TrendyBeatz.com)",
+          "artist": "Ebodele Ayokunle",
+          "duration": "2:47",
+          "id": "0RKM2"
+        },
+        {
+          "title": "Best of Olamide Greatest Hits Mix Vol 1",
+          "artist": "DJ DONMIX",
+          "duration": "56:41",
+          "id": "wQmbv1k"
+        },
+        {
+          "title": "Asake-Omo-Ope-ft.-Olamide",
+          "artist": "Joshua",
+          "duration": "2:46",
+          "id": "N6P7p"
+        },
+        {
+          "title": "Olamide x Wizkid type beat  Afrobeat Instrumental Morning",
+          "artist": "DziBeatz",
+          "duration": "3:32",
+          "id": "AMdNv"
+        }
+      ]
+    },
+    {
+      "artist": "Runtown",
+      "tracks": [
+        {
+          "title": "Runtown-Mad-Over-You",
+          "artist": "Tesy",
+          "duration": "3:35",
+          "id": "32oNq7Z"
+        },
+        {
+          "title": "Runtown-Mad-Over-You",
+          "artist": "Tesy",
+          "duration": "3:35",
+          "id": "oWxkAJR"
+        },
+        {
+          "title": "International (Feat. Runtown)",
+          "artist": "TerryTheVoice",
+          "duration": "3:02",
+          "id": "o4Qrg"
+        },
+        {
+          "title": "Runtown - Oh Oh Oh (Lucie)",
+          "artist": "Kiwre",
+          "duration": "3:04",
+          "id": "K9v0y"
+        },
+        {
+          "title": "Eastbound Countown",
+          "artist": "Chinenual",
+          "duration": "4:59",
+          "id": "nZyA4"
+        }
+      ]
+    },
+    {
+      "artist": "2Baba",
+      "tracks": [
+        {
+          "title": "2Baba-aka-2Face-Idibia-African-Queen",
+          "artist": "Ikmax LTD",
+          "duration": "4:53",
+          "id": "BRw93qA"
+        },
+        {
+          "title": "13 African Queen HDV",
+          "artist": "Innocent '2Baba' Idibia",
+          "duration": "4:24",
+          "id": "Jbk7p"
+        },
+        {
+          "title": "08 Ole HDV",
+          "artist": "Innocent '2Baba' Idibia",
+          "duration": "4:34",
+          "id": "b9WKK"
+        },
+        {
+          "title": "14 Keep On Rockin HDV",
+          "artist": "Innocent '2Baba' Idibia",
+          "duration": "3:42",
+          "id": "QNk0W"
+        },
+        {
+          "title": "04 Other Side of Existence HDV ",
+          "artist": "Innocent '2Baba' Idibia",
+          "duration": "4:39",
+          "id": "YJj5J"
+        }
+      ]
+    },
+    {
+      "artist": "Asa",
+      "tracks": [
+        {
+          "title": "Bacardi (feat. Asa, Flory)",
+          "artist": "Goshiy",
+          "duration": "2:18",
+          "id": "kmZQ00w"
+        },
+        {
+          "title": "Asa-IDG-ft-WizKid-(JustNaija.com)",
+          "artist": "Adedamz1",
+          "duration": "3:08",
+          "id": "vgwwm"
+        },
+        {
+          "title": "Asa mix",
+          "artist": "DJ DONMIX",
+          "duration": "70:57",
+          "id": "a5Ordqg"
+        },
+        {
+          "title": "ASA BRONKS - TEU SORRISO TRAZ PAZ (prod. CENA UNDERGROUND)",
+          "artist": "Cena Underground",
+          "duration": "2:36",
+          "id": "YoK1B8y"
+        },
+        {
+          "title": "Asa Spades - Drippy Jungle",
+          "artist": "BassX",
+          "duration": "2:53",
+          "id": "A7ggv"
+        }
+      ]
+    },
+    {
+      "artist": "Mr Eazi",
+      "tracks": [
+        {
+          "title": "DJ Neptune, Joeboy & Mr Eazi - Nobody (Official Video) [SbHx9Ps7B4g]",
+          "artist": "@davidjonnes099",
+          "duration": "2:29",
+          "id": "V4bo5ga"
+        },
+        {
+          "title": "DJ Neptune, Joeboy & Mr Eazi - Nobody (Official Video) [SbHx9Ps7B4g] (1)",
+          "artist": "@davidjonnes099",
+          "duration": "2:29",
+          "id": "bv3gmXW"
+        },
+        {
+          "title": "Memories",
+          "artist": "Disdazie",
+          "duration": "2:07",
+          "id": "Axd9bKm"
+        },
+        {
+          "title": "Fenn Soroll, PREXSE - Audazia ",
+          "artist": "PREXSE",
+          "duration": "5:06",
+          "id": "w2qOAwW"
+        },
+        {
+          "title": "Fenn Soroll, PREXSE - Audazia (Radio Edit)",
+          "artist": "PREXSE",
+          "duration": "3:45",
+          "id": "lGbE2bK"
+        }
+      ]
+    },
+    {
+      "artist": "Tems",
+      "tracks": [
+        {
+          "title": "Dave & Tems - Raindance (JRDN. House Remix)",
+          "artist": "JRDN.",
+          "duration": "2:53",
+          "id": "W0EbJ3Z"
+        },
+        {
+          "title": "LE TEMS FILE",
+          "artist": "Bisherop",
+          "duration": "3:02",
+          "id": "NPxaQ"
+        },
+        {
+          "title": "Tems-Free-Mind-(TrendyBeatz.com)",
+          "artist": "Abiodun Jamiu",
+          "duration": "4:08",
+          "id": "oy5vvX"
+        },
+        {
+          "title": "Tems-Ft-Drake-Fountains-(TrendyBeatz.com)",
+          "artist": "Abiodun Jamiu",
+          "duration": "3:12",
+          "id": "x6qwpP2"
+        },
+        {
+          "title": "(FREE) Tems x Ralycia x Johad - Sensashnal - SOULFUL AMAPIANO TYPE BEAT 87 (prod by AFROBANGV)",
+          "artist": "Afrobangv",
+          "duration": "5:39",
+          "id": "1VXojjX"
+        }
+      ]
+    },
+    {
+      "artist": "Omah Lay",
+      "tracks": [
+        {
+          "title": "Omahlay - Reason by DJ Sammi ",
+          "artist": "Dj sammi",
+          "duration": "1:23",
+          "id": "RR3y6AZ"
+        },
+        {
+          "title": "Omah-Lay-Bad-Influence-Instrumental",
+          "artist": "droolvibes",
+          "duration": "2:19",
+          "id": "M6l1j"
+        },
+        {
+          "title": "Sambisa - Omah Lay x Wizkid Afrobeat Type Instrumental",
+          "artist": "Global Soundz",
+          "duration": "3:10",
+          "id": "1gRRW"
+        },
+        {
+          "title": "Distance [ Afrobeat x Ckay x Omah Lay type beat ]",
+          "artist": "DIK3L",
+          "duration": "2:48",
+          "id": "YKg1q"
+        },
+        {
+          "title": "Titomahi, wayle - Ferrari (feat. Zlayasyka)",
+          "artist": "Titomahi",
+          "duration": "2:55",
+          "id": "rEk8AjV"
+        }
+      ]
+    },
+    {
+      "artist": "Fireboy DML",
+      "tracks": [
+        {
+          "title": "Johnny Drille Ft Fireboy DML - Angelina",
+          "artist": "Thorfinn son of THORS",
+          "duration": "3:03",
+          "id": "PQ2EERk"
+        },
+        {
+          "title": "Peru-Ed Sheeran Fireboy DML (Outlier Remix)",
+          "artist": "Outlier",
+          "duration": "2:59",
+          "id": "zyzxq"
+        },
+        {
+          "title": "Fireboy-DML-Vibration-(JustNaija.com)",
+          "artist": "FEHOSIS'ART",
+          "duration": "3:18",
+          "id": "3v9mV"
+        },
+        {
+          "title": "Fireboy_DML_Ajoke_9jaflaver.com_",
+          "artist": "Divine",
+          "duration": "3:15",
+          "id": "O7vOl"
+        },
+        {
+          "title": "Olamide feat. Fireboy DML - Plenty ",
+          "artist": "OLAMIDE BADDOO",
+          "duration": "2:50",
+          "id": "Evbq0VJ"
+        }
+      ]
+    },
+    {
+      "artist": "Joeboy",
+      "tracks": [
+        {
+          "title": "Joeboy - Baby (Visualizer)",
+          "artist": "soloyoungblood5418",
+          "duration": "2:45",
+          "id": "oRbkP95"
+        },
+        {
+          "title": "Joeboy - Likkle Riddim (Official Music Video) [RVJz7IF3bsY]",
+          "artist": "@davidjonnes099",
+          "duration": "2:47",
+          "id": "2R29PwG"
+        },
+        {
+          "title": "Joeboy - Baby (Visualizer) [I6wzhp4g2Cw]",
+          "artist": "@davidjonnes099",
+          "duration": "2:45",
+          "id": "ZaZV1Pg"
+        },
+        {
+          "title": "Joeboy - Likkle Riddim (Official Music Video) [RVJz7IF3bsY]",
+          "artist": "@davidjonnes099",
+          "duration": "2:47",
+          "id": "qO3ZMM"
+        },
+        {
+          "title": "Joeboy - Sip (Alcohol) [Official Music Video] [UEcAPvoSe_8]",
+          "artist": "@davidjonnes099",
+          "duration": "2:54",
+          "id": "pVkA48o"
+        }
+      ]
+    },
+    {
+      "artist": "Rema",
+      "tracks": [
+        {
+          "title": "rema (remix) demo",
+          "artist": "Lord whilston",
+          "duration": "2:36",
+          "id": "xPqqEP7"
+        },
+        {
+          "title": "rema - remix contest",
+          "artist": "VIRGIN KOLADA",
+          "duration": "2:27",
+          "id": "VKwl3Vr"
+        },
+        {
+          "title": "swell - i want to take you everywhere",
+          "artist": "ZenSupremacy",
+          "duration": "4:01",
+          "id": "GRjQb"
+        },
+        {
+          "title": "DEFFIE X No Tv No Radio - Curtains",
+          "artist": "ZenSupremacy",
+          "duration": "3:10",
+          "id": "blwJM"
+        },
+        {
+          "title": "Calm down Rema ft Bella240 ",
+          "artist": "BELLA240",
+          "duration": "1:03",
+          "id": "4x4BkyZ"
+        }
+      ]
+    },
+    {
+      "artist": "Ayra Starr",
+      "tracks": [
+        {
+          "title": "Ayra Starr Type Beat (freebeat)",
+          "artist": "Heis",
+          "duration": "1:21",
+          "id": "8OX3Z5p"
+        },
+        {
+          "title": "Ayra Starr Rush",
+          "artist": "Njofang",
+          "duration": "3:05",
+          "id": "02bMyYV"
+        },
+        {
+          "title": "Ayra-Starr-Bloody-Samaritan",
+          "artist": "Victoria Nwose",
+          "duration": "3:07",
+          "id": "qpzaM"
+        },
+        {
+          "title": "Crayon-Ft.-Ayra-Starr-Ngozi-Instrumental-Prod.-By-Sarz",
+          "artist": "JVO Records",
+          "duration": "3:41",
+          "id": "6RQxpE"
+        },
+        {
+          "title": "Ayra-Starr-Ft.-CKay-Beggie-Beggie",
+          "artist": "Holaniyi",
+          "duration": "3:29",
+          "id": "2RPG3"
+        }
+      ]
+    },
+    {
+      "artist": "Kizz Daniel",
+      "tracks": [
+        {
+          "title": "Kizz Daniel- Al-Jannah (Open Verse Freestyle)",
+          "artist": "VIRGIN KOLADA",
+          "duration": "1:49",
+          "id": "y2zVXZX"
+        },
+        {
+          "title": "Kizz-Daniel-Twe-Twe-TrendyBeatz.com",
+          "artist": "ResonixMusic",
+          "duration": "2:25",
+          "id": "PgE6O7J"
+        },
+        {
+          "title": "Kizz-Daniel-Pour-Me-Water-(JustNaija.com)",
+          "artist": "Emmanuel Felix Chinonyerem",
+          "duration": "2:26",
+          "id": "zyOR5"
+        },
+        {
+          "title": "Kizz_Daniel_-_Buga_Ft_Tekno_(Lyrics)(360p)",
+          "artist": "Hamza",
+          "duration": "2:40",
+          "id": "43kKZ"
+        },
+        {
+          "title": "AdekunleGoldJoreFtKizzDaniel",
+          "artist": "WasiuOlamilekan",
+          "duration": "2:56",
+          "id": "43aY9"
+        }
+      ]
+    },
+    {
+      "artist": "Mayorkun",
+      "tracks": [
+        {
+          "title": "Joeboy - Don't Call Me Back (feat. Mayorkun) [Visualizer]",
+          "artist": "soloyoungblood5418",
+          "duration": "2:34",
+          "id": "x6RrOXX"
+        },
+        {
+          "title": "Mayorkun-Ma",
+          "artist": "Ikmax LTD",
+          "duration": "3:27",
+          "id": "91Q611o"
+        },
+        {
+          "title": "Mayorkun-Mama",
+          "artist": "Ikmax LTD",
+          "duration": "3:27",
+          "id": "1zp885"
+        },
+        {
+          "title": "Mayorkun-Mama",
+          "artist": "Ikmax LTD",
+          "duration": "3:27",
+          "id": "JBWrk9p"
+        },
+        {
+          "title": "Mayorkun-Mama111",
+          "artist": "Ikmax LTD",
+          "duration": "3:27",
+          "id": "02YlX9j"
+        }
+      ]
+    },
+    {
+      "artist": "Naira Marley",
+      "tracks": [
+        {
+          "title": "Naira Marley - Kojosese Svansy Remix",
+          "artist": "Svansy",
+          "duration": "2:23",
+          "id": "ko4g1K"
+        },
+        {
+          "title": "Busiswa-Where-You-Dey-Go-ft-Naira-Marley-(JustNaija.com)",
+          "artist": "Nwachukwu Emmanuel",
+          "duration": "3:14",
+          "id": "qpGbb"
+        },
+        {
+          "title": "Naira-Marley-Ft.-Zlatan-Ibile-Am-I-A-Yahoo-Boy",
+          "artist": "Luca",
+          "duration": "2:29",
+          "id": "JNGkZ"
+        },
+        {
+          "title": "Naira-Marley-Jo-Dada-(TrendyBeatz.com)",
+          "artist": "Cee",
+          "duration": "2:24",
+          "id": "M62vj"
+        },
+        {
+          "title": "Naira-Marley-Soapy-1",
+          "artist": "Kingire",
+          "duration": "2:54",
+          "id": "amgxo"
+        }
+      ]
+    },
+    {
+      "artist": "Zlatan",
+      "tracks": [
+        {
+          "title": "Zlatan-Ale-Yi-(TrendyBeatz.com)",
+          "artist": "Emmanuel",
+          "duration": "2:42",
+          "id": "Q6QP3"
+        },
+        {
+          "title": "Hallelu-ft.-Zlatan-Bella-Shmurda",
+          "artist": "Badboy",
+          "duration": "3:38",
+          "id": "5OxGV"
+        },
+        {
+          "title": "Zlatan-Lagos-Anthem-Money-No-Dey-Lagos",
+          "artist": "Adesola",
+          "duration": "3:30",
+          "id": "yGNJP"
+        },
+        {
+          "title": "Naira-Marley-Ft.-Zlatan-Ibile-Am-I-A-Yahoo-Boy",
+          "artist": "Luca",
+          "duration": "2:29",
+          "id": "JNGkZ"
+        },
+        {
+          "title": "Broda-Shaggi-Ft.-Zlatan-Okoto",
+          "artist": "Fazzy",
+          "duration": "2:54",
+          "id": "bm6RP"
+        }
+      ]
+    },
+    {
+      "artist": "Bella Shmurda",
+      "tracks": [
+        {
+          "title": "Hallelu-ft.-Zlatan-Bella-Shmurda",
+          "artist": "Badboy",
+          "duration": "3:38",
+          "id": "5OxGV"
+        },
+        {
+          "title": "Bella-Shmurda-Moving-Fast-Rush-1",
+          "artist": "Dkingajiboyeolayinka",
+          "duration": "1:00",
+          "id": "V602N"
+        },
+        {
+          "title": "Seyi-Vibez-Ft-Bella-Shmurda-No-Caution-Gbemidebe-(TrendyBeatz.com)",
+          "artist": "Jumjum",
+          "duration": "2:10",
+          "id": "ambww"
+        },
+        {
+          "title": "Bella-Shmurda-Champion-(TrendyBeatz.com)",
+          "artist": "Mostly",
+          "duration": "2:44",
+          "id": "EaWaJ"
+        },
+        {
+          "title": "Bella-Shmurda-Ft.-Zlatan-Lincoln-Cash-App",
+          "artist": "unhack",
+          "duration": "3:56",
+          "id": "WaKqv"
+        }
+      ]
+    },
+    {
+      "artist": "Ruger",
+      "tracks": [
+        {
+          "title": "Ruger x Buju x patoranking type beat",
+          "artist": "Heis",
+          "duration": "2:57",
+          "id": "Qb2yQw1"
+        },
+        {
+          "title": "Mari Ruger - Itâ•˙s The Dog",
+          "artist": "The LAnd Records",
+          "duration": "2:31",
+          "id": "7MNMr"
+        },
+        {
+          "title": "Plug - Yung Ruger - SOTI vol.1 ",
+          "artist": "_very__rare_",
+          "duration": "2:00",
+          "id": "V0aW9"
+        },
+        {
+          "title": "Rave Rager 24",
+          "artist": "ColdHART",
+          "duration": "3:58",
+          "id": "kPY7N"
+        },
+        {
+          "title": "ALWYNE THUGGERSON-Trace(prod by rugby)",
+          "artist": "Alwyne Thuggerson ",
+          "duration": "3:04",
+          "id": "0XqPBYK"
+        }
+      ]
+    },
+    {
+      "artist": "Ckay",
+      "tracks": [
+        {
+          "title": "CKay - Love Nwantiti (Andros Remix)",
+          "artist": "Andros",
+          "duration": "3:04",
+          "id": "xNZAq"
+        },
+        {
+          "title": "Ckay - Love Nwantiti (Haechi Remix)",
+          "artist": "HAECHI",
+          "duration": "2:54",
+          "id": "JBZX0"
+        },
+        {
+          "title": "CKay Love Nwantiti Radical One Remix 95bpm",
+          "artist": "Radical One 🇩🇴",
+          "duration": "3:13",
+          "id": "Al9qK"
+        },
+        {
+          "title": "Ckay - Love Nwantiti ( Lyrics ) “Aesthetic Edit” __ Aesthetic #ckay #lovenwantiti #lyrics #shorts [7_qtVgW8zRo]",
+          "artist": "@davidjonnes099",
+          "duration": "0:15",
+          "id": "xdRAWMY"
+        },
+        {
+          "title": "Ayra-Starr-Ft.-CKay-Beggie-Beggie",
+          "artist": "Holaniyi",
+          "duration": "3:29",
+          "id": "2RPG3"
+        }
+      ]
+    },
+    {
+      "artist": "Oxlade",
+      "tracks": [
+        {
+          "title": "OXLADE DKT ",
+          "artist": "σאყ 🐐",
+          "duration": "2:18",
+          "id": "oRNkX"
+        },
+        {
+          "title": "Tunji Ige - Temptation (feat. Oxlade) [OPIYO Remix]",
+          "artist": "OPIYO",
+          "duration": "2:43",
+          "id": "PkodX"
+        },
+        {
+          "title": "Tωm Unit & Knite - PERICOCLADES",
+          "artist": "Tωm Unit",
+          "duration": "3:03",
+          "id": "bdj6Q"
+        },
+        {
+          "title": "Xenoblade Chronicles - Mechanical Rhythm [Young Obed Cover]",
+          "artist": "Young Obed [Done w/Audius]",
+          "duration": "3:01",
+          "id": "D7EVg"
+        },
+        {
+          "title": "You Don't Like Xenoblade X?",
+          "artist": "How2BEpic",
+          "duration": "2:33",
+          "id": "ZZJyv"
+        }
+      ]
+    },
+    {
+      "artist": "Seyi Vibez",
+      "tracks": [
+        {
+          "title": "Seyi-Vibez-Ft-Bella-Shmurda-No-Caution-Gbemidebe-(TrendyBeatz.com)",
+          "artist": "Jumjum",
+          "duration": "2:10",
+          "id": "ambww"
+        },
+        {
+          "title": "T-Dollar-Ft-Seyi-Vibez-Nobody-(TrendyBeatz.com)",
+          "artist": "Comrade ",
+          "duration": "3:03",
+          "id": "vg3av"
+        },
+        {
+          "title": "BNXN_Buju_Ft_Kizz_Daniel_Seyi_Vibez_-_Gwagalada",
+          "artist": "SophiaBoi",
+          "duration": "3:09",
+          "id": "lZ9JygG"
+        },
+        {
+          "title": "BNXN-fka-Buju-GWAGWALADA-Ft-Kizz-Daniel-Seyi-Vibez-(JustNaija.com)",
+          "artist": "johnsonjoe373",
+          "duration": "3:09",
+          "id": "KdaQgGl"
+        },
+        {
+          "title": "Vibez_Inc_Ft_Muyeez_Seyi_Vibez_-_Instagram",
+          "artist": "SophiaBoi",
+          "duration": "2:20",
+          "id": "JBq89Yz"
+        }
+      ]
+    },
+    {
+      "artist": "Adekunle Gold",
+      "tracks": [
+        {
+          "title": "Adekunle-Gold-High-ft-Davido-(JustNaija.com)",
+          "artist": "TrillerAlice",
+          "duration": "3:14",
+          "id": "jlbJ1"
+        },
+        {
+          "title": "Adekunle-Gold-My-Life",
+          "artist": "gr8nation",
+          "duration": "3:10",
+          "id": "lGv9K"
+        },
+        {
+          "title": "Adekunle-Gold-Mercy-(TrendyBeatz.com)",
+          "artist": "Joevic391",
+          "duration": "2:48",
+          "id": "N6Pp4"
+        },
+        {
+          "title": "Free-Afrobeats-Davido-x-Mayorkun-x-Adekunle-Gold-Type-Beat-via-instrumentals.com_.ng_",
+          "artist": "Tomisin Adebola",
+          "duration": "3:16",
+          "id": "oaYP7"
+        },
+        {
+          "title": "AdekunleGoldJoreFtKizzDaniel",
+          "artist": "WasiuOlamilekan",
+          "duration": "2:56",
+          "id": "43aY9"
+        }
+      ]
+    }
+  ]
+}

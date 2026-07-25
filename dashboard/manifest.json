@@ -1,0 +1,24 @@
+{
+  "name": "ELLA AI Robot Controller",
+  "short_name": "ELLA Cloud",
+  "description": "Premium Cloud and Voice Control Dashboard for the E.L.L.A Robot.",
+  "start_url": "/index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0A0A0C",
+  "theme_color": "#FF3B30",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
